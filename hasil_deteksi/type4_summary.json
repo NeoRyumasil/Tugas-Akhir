@@ -1,0 +1,94 @@
+{
+  "config": {
+    "repo_root": "E:\\Github\\Tugas Akhir\\JfreeChart\\jfreechart",
+    "deckard_fragments": "E:\\Github\\Tugas Akhir\\hasil_deteksi\\filtered_deckard_fragments.csv",
+    "out_dir": "E:\\Github\\Tugas Akhir\\hasil_deteksi",
+    "model_name": "microsoft/graphcodebert-base",
+    "encode_mode": "body_only",
+    "min_effective_lines": 6,
+    "max_effective_lines": 100,
+    "max_size_ratio": 2.0,
+    "exclude_boilerplate": true,
+    "include_constructors": false,
+    "allow_same_override": false,
+    "allow_mismatched_return": false,
+    "batch_size": 16,
+    "max_length": 512,
+    "center_embeddings": true,
+    "top_k": 30,
+    "min_sem_sim": 0.6,
+    "max_lex_sim": 0.5,
+    "force_recompute": false,
+    "sample_top_n": 25,
+    "export_stage1_jsonl": "hasil_deteksi\\type4_stage1_pool.jsonl",
+    "max_export_pairs": 3000,
+    "device": "cpu",
+    "used_embedding_cache": false
+  },
+  "funnel": {
+    "java_files_scanned": 666,
+    "raw_methods_extracted": 8685,
+    "valid_methods_after_filter": 2323,
+    "semantic_candidate_pairs": 24733,
+    "after_deckard_exclusion": 24733,
+    "final_type4_pairs": 403
+  },
+  "filter_breakdown": {
+    "skipped_abstract_methods": 617,
+    "filtered_constructors": 863,
+    "filtered_short_methods": 4119,
+    "filtered_long_methods": 49,
+    "filtered_boilerplate_methods": 714,
+    "deckard_exclusion_file_found": false,
+    "deckard_excluded_pairs_loaded": 0,
+    "excluded_deckard_overlap": 0,
+    "excluded_size_ratio": 2495,
+    "excluded_return_type": 9502,
+    "excluded_same_override": 1084,
+    "excluded_caller_callee": 812,
+    "excluded_high_lexical_sim": 10437,
+    "ast_parse_errors": 0,
+    "ast_error_samples": []
+  },
+  "score_distributions": {
+    "semantic_sim": {
+      "min": 0.6005,
+      "median": 0.6687,
+      "mean": 0.6819,
+      "max": 0.9305
+    },
+    "token_jaccard": {
+      "min": 0.163,
+      "median": 0.4414,
+      "mean": 0.4312,
+      "max": 0.5
+    },
+    "token_seq_ratio": {
+      "min": 0.0887,
+      "median": 0.35,
+      "mean": 0.3455,
+      "max": 0.5
+    }
+  },
+  "scope_distribution": {
+    "same_class": {
+      "count": 27,
+      "percentage": 6.7
+    },
+    "same_package": {
+      "count": 65,
+      "percentage": 16.13
+    },
+    "cross_package": {
+      "count": 311,
+      "percentage": 77.17
+    }
+  },
+  "stage1_export": {
+    "path": "hasil_deteksi\\type4_stage1_pool.jsonl",
+    "exported_pairs": 403,
+    "max_export_pairs": 3000,
+    "size_bytes": 2699630,
+    "size_mb": 2.57
+  }
+}

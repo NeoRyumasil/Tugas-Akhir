@@ -1,0 +1,43 @@
+{
+  "model_name": "microsoft/graphcodebert-base",
+  "use_body_only": true,
+  "train_config": {
+    "train_pairs": 30000,
+    "val_pairs": 3000,
+    "test_pairs": 4000,
+    "epochs": 2,
+    "effective_batch_size": 32,
+    "learning_rate": 2e-05,
+    "max_length": 512
+  },
+  "bigclonebench_test_metrics": {
+    "accuracy": 0.9585,
+    "precision": 0.79,
+    "recall": 0.9488,
+    "f1": 0.8621,
+    "roc_auc": 0.9871,
+    "confusion_matrix": {
+      "tn": 3315,
+      "fp": 138,
+      "fn": 28,
+      "tp": 519
+    }
+  },
+  "jfreechart_reranking": {
+    "stage1_pool_pairs": 403,
+    "counts_by_threshold": {
+      ">=0.50": 232,
+      ">=0.70": 162,
+      ">=0.80": 131,
+      ">=0.90": 96,
+      ">=0.95": 72
+    },
+    "selected_threshold": 0.8,
+    "selected_pairs": 131,
+    "selected_scope_distribution": {
+      "same_class": 13,
+      "same_package": 29,
+      "cross_package": 89
+    }
+  }
+}
