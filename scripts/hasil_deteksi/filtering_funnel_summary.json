@@ -1,0 +1,162 @@
+{
+  "config": {
+    "input": "E:\\Github\\Tugas Akhir\\hasil_deteksi\\deckard_jreechart_50_2_095.txt",
+    "repo_root": "E:\\Github\\Tugas Akhir\\JfreeChart\\jfreechart",
+    "out_dir": "E:\\Github\\Tugas Akhir\\scripts\\hasil_deteksi",
+    "min_effective_lines": 6,
+    "overlap_threshold": 0.8,
+    "inter_group_match_ratio": 0.8,
+    "include_constructors": false,
+    "exclude_boilerplate": false,
+    "strict_type2": false,
+    "type2_mode": "blind_renaming (ID)",
+    "rewrite_path_prefix": null
+  },
+  "funnel": [
+    {
+      "stage_id": "Stage 0",
+      "stage_name": "Raw Deckard",
+      "groups": 7802,
+      "fragments": 41521,
+      "groups_removed_from_prev": 0,
+      "fragments_removed_from_prev": 0,
+      "groups_reduction_from_raw_pct": 0.0,
+      "fragments_reduction_from_raw_pct": 0.0
+    },
+    {
+      "stage_id": "Stage 1",
+      "stage_name": "Intra-Method Containment",
+      "groups": 3326,
+      "fragments": 13525,
+      "groups_removed_from_prev": 4476,
+      "fragments_removed_from_prev": 27996,
+      "groups_reduction_from_raw_pct": 57.37,
+      "fragments_reduction_from_raw_pct": 67.43
+    },
+    {
+      "stage_id": "Stage 2",
+      "stage_name": "Effective Lines & Boilerplate",
+      "groups": 2981,
+      "fragments": 12249,
+      "groups_removed_from_prev": 345,
+      "fragments_removed_from_prev": 1276,
+      "groups_reduction_from_raw_pct": 61.79,
+      "fragments_reduction_from_raw_pct": 70.5
+    },
+    {
+      "stage_id": "Stage 3",
+      "stage_name": "Intra-Group Overlap Cleanup",
+      "groups": 2941,
+      "fragments": 12031,
+      "groups_removed_from_prev": 40,
+      "fragments_removed_from_prev": 218,
+      "groups_reduction_from_raw_pct": 62.3,
+      "fragments_reduction_from_raw_pct": 71.02
+    },
+    {
+      "stage_id": "Stage 4",
+      "stage_name": "Inter-Group Deduplication",
+      "groups": 1333,
+      "fragments": 6266,
+      "groups_removed_from_prev": 1608,
+      "fragments_removed_from_prev": 5765,
+      "groups_reduction_from_raw_pct": 82.91,
+      "fragments_reduction_from_raw_pct": 84.91
+    },
+    {
+      "stage_id": "Stage 5",
+      "stage_name": "Final Classified & Scoped",
+      "groups": 1333,
+      "fragments": 6266,
+      "groups_removed_from_prev": 0,
+      "fragments_removed_from_prev": 0,
+      "groups_reduction_from_raw_pct": 82.91,
+      "fragments_reduction_from_raw_pct": 84.91
+    }
+  ],
+  "filter_breakdown": {
+    "filtered_non_method_fragments": 26688,
+    "filtered_constructor_fragments": 908,
+    "filtered_short_fragments": 1157,
+    "filtered_boilerplate_fragments": 0,
+    "filtered_intra_group_overlap_fragments": 178,
+    "filtered_inter_group_subsumed_groups": 1608,
+    "filtered_inter_group_subsumed_fragments": 5765,
+    "groups_dropped_stage1_lt2": 4476,
+    "groups_dropped_stage2_lt2": 345,
+    "groups_dropped_stage3_lt2": 40
+  },
+  "final_totals": {
+    "clone_groups": 1333,
+    "clone_fragments": 6266,
+    "clone_pairs": 80734,
+    "unique_java_files": 284,
+    "unique_packages": 38,
+    "groups_with_boilerplate": 112,
+    "groups_with_boilerplate_pct": 8.4,
+    "boilerplate_fragments": 2195,
+    "boilerplate_fragments_pct": 35.03
+  },
+  "final_group_distribution": {
+    "Type-1": {
+      "count": 66,
+      "percentage": 4.95
+    },
+    "Type-2": {
+      "count": 133,
+      "percentage": 9.98
+    },
+    "Type-3": {
+      "count": 1134,
+      "percentage": 85.07
+    }
+  },
+  "final_pair_distribution": {
+    "Type-1": {
+      "count": 580,
+      "percentage": 0.72
+    },
+    "Type-2": {
+      "count": 12252,
+      "percentage": 15.18
+    },
+    "Type-3": {
+      "count": 67902,
+      "percentage": 84.11
+    }
+  },
+  "final_scope_distribution": {
+    "same_class": {
+      "count": 446,
+      "percentage": 33.46
+    },
+    "same_package": {
+      "count": 290,
+      "percentage": 21.76
+    },
+    "cross_package": {
+      "count": 597,
+      "percentage": 44.79
+    }
+  },
+  "final_effective_line_stats": {
+    "min": 6,
+    "median": 9.0,
+    "mean": 9.13,
+    "max": 40
+  },
+  "diagnostics": {
+    "missing_files": 0,
+    "unique_missing_files": 0,
+    "invalid_ranges": 0,
+    "skipped_empty_groups": 0,
+    "skipped_single_fragment_groups": 0,
+    "unparsed_lines": 0,
+    "empty_token_fragments": 0,
+    "ast_parse_errors": 0,
+    "missing_file_samples": [],
+    "invalid_range_samples": [],
+    "unparsed_line_samples": [],
+    "ast_parse_error_samples": []
+  }
+}

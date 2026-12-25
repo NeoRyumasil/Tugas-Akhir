@@ -1,0 +1,63 @@
+{
+  "config": {
+    "input": "E:\\Github\\Tugas Akhir\\hasil_deteksi\\deckard_jreechart_50_2_095.txt",
+    "repo_root": "E:\\Github\\Tugas Akhir\\JfreeChart\\jfreechart",
+    "out_dir": "E:\\Github\\Tugas Akhir\\scripts\\hasil_deteksi",
+    "strict_type2": false,
+    "type2_mode": "blind_renaming (ID)"
+  },
+  "totals": {
+    "valid_clone_groups": 7802,
+    "total_clone_fragments": 41521,
+    "total_clone_pairs": 1047930,
+    "unique_java_files": 451,
+    "fragments_over_100_lines": 2534,
+    "fragments_over_100_lines_pct": 6.1
+  },
+  "group_distribution": {
+    "Type-1": {
+      "count": 423,
+      "percentage": 5.42
+    },
+    "Type-2": {
+      "count": 948,
+      "percentage": 12.15
+    },
+    "Type-3": {
+      "count": 6431,
+      "percentage": 82.43
+    }
+  },
+  "pair_distribution": {
+    "Type-1": {
+      "count": 2042,
+      "percentage": 0.19
+    },
+    "Type-2": {
+      "count": 51220,
+      "percentage": 4.89
+    },
+    "Type-3": {
+      "count": 994668,
+      "percentage": 94.92
+    }
+  },
+  "fragment_line_stats": {
+    "min": 2,
+    "median": 17.0,
+    "mean": 37.27,
+    "max": 2596
+  },
+  "diagnostics": {
+    "missing_files": 0,
+    "unique_missing_files": 0,
+    "invalid_ranges": 0,
+    "skipped_empty_groups": 0,
+    "skipped_single_fragment_groups": 0,
+    "unparsed_lines": 0,
+    "empty_token_fragments": 0,
+    "missing_file_samples": [],
+    "invalid_range_samples": [],
+    "unparsed_line_samples": []
+  }
+}

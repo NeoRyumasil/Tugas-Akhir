@@ -1,0 +1,19 @@
+# Kecualikan repositori target (pihak ketiga)
+JfreeChart/
+JFreeChart/
+
+# Python cache & virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# File model/embedding besar (persiapan GraphCodeBERT nanti)
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# File sementara editor & OS
+.DS_Store
+Thumbs.db
